@@ -29,6 +29,7 @@
             android:text="Choose a city" />
 
         <RadioGroup
+            android:id="@+id/GroupCities"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:orientation="vertical">
@@ -104,6 +105,7 @@
             android:layout_marginBottom="16dp"/>
 
         <RadioGroup
+            android:id="@+id/GroupPeriods"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:orientation="vertical">
@@ -143,7 +145,7 @@
     </LinearLayout>
 
     <Button
-        android:id="@+id/ShowForekast"
+        android:id="@+id/ShowForecast"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:backgroundTint="#2196F3"
